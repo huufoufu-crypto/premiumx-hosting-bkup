@@ -7,7 +7,7 @@
       "plan": "terminal",
       "plan_expires": "2027-12-01T17:55:00.309345+00:00",
       "joined": "2026-12-01T17:41:21.588095+00:00",
-      "last_seen": "2026-12-02T10:28:41.607884+00:00",
+      "last_seen": "2026-12-02T10:40:03.198381+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -22,7 +22,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 7,
-        "logins": 283
+        "logins": 295
       },
       "last_expiry_warn": -1
     },
@@ -133,7 +133,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-02T10:01:29.640434+00:00",
-      "last_seen": "2026-12-02T10:01:29.640448+00:00",
+      "last_seen": "2026-12-02T10:39:26.922759+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -148,7 +148,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 0,
-        "logins": 1
+        "logins": 5
       }
     },
     "7958364334": {
@@ -178,28 +178,28 @@
     }
   },
   "bots": {
-    "aac63201a67771a4": {
-      "_id": "aac63201a67771a4",
+    "ef5ce1c74625dc6a": {
+      "_id": "ef5ce1c74625dc6a",
       "owner": 8740135346,
-      "name": "stolenhost",
-      "dir": "/home/master/spynode/data/projects/premium-hosting-main--1--d080/sandbox/8740135346_aac63201a67771a4",
-      "created": "2026-12-01T18:18:21.358501+00:00",
+      "name": "jdhdjd",
+      "dir": "/home/master/spynode/data/projects/premium-hosting-main--1--d080/sandbox/8740135346_ef5ce1c74625dc6a",
+      "created": "2026-12-02T10:18:56.103467+00:00",
       "enc_files": [
         {
-          "key_id": "GWuYAIuTYe6_X4GCVPcrEA",
-          "enc_path": "/home/master/spynode/data/projects/premium-hosting-main--1--d080/storage/encfiles/8740135346/1796149102_stolenhost_py.enc",
-          "filename": "stolenhost.py",
-          "rel_path": "stolenhost.py"
+          "key_id": "LBBQkVP8GQN48_2DXHyUfQ",
+          "enc_path": "/home/master/spynode/data/projects/premium-hosting-main--1--d080/storage/encfiles/8740135346/1796206736_jdhdjd_py.enc",
+          "filename": "jdhdjd.py",
+          "rel_path": "jdhdjd.py"
         }
       ],
       "env": {},
-      "status": "stopped",
+      "status": "running",
       "cron": {},
       "gh_synced_at": 0,
-      "last_started": "2026-12-01T18:18:27.130603+00:00",
-      "last_error": "2026-12-01 18:22:07,408 - __main__ - INFO - 🗑️ 𝐑𝐞𝐦𝐨𝐯𝐞𝐝 𝐫𝐮𝐧𝐧𝐢𝐧𝐠 𝐬𝐜𝐫𝐢𝐩𝐭: 8740135346/igstoryapi.py\n2026-12-01 18:22:09,115 (__init__.py:1301 MainThread) ERROR - TeleBot: \"Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running\"\n2026-12-01 18:22:09,115 - TeleBot - ERROR - Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running\n2026-12-01 18:22:57,608 - __main__ - INFO - 💾 𝐒𝐚𝐯𝐞𝐝 𝐫𝐮𝐧𝐧𝐢𝐧𝐠 𝐬𝐜𝐫𝐢𝐩𝐭: 8740135346/igstoryapi.py\n2026-12-01 18:23:00,726 - __main__ - INFO - 🗑️ 𝐑𝐞𝐦𝐨𝐯𝐞𝐝 𝐫𝐮𝐧𝐧𝐢𝐧𝐠 𝐬𝐜𝐫𝐢𝐩𝐭: 8740135346/igstoryapi.py\n2026-12-01 18:23:08,256 - __main__ - INFO - 🗑️ 𝐑𝐞𝐦𝐨𝐯𝐞𝐝 𝐟𝐢𝐥𝐞 'igstoryapi.py' 𝐟𝐨𝐫 𝐮𝐬𝐞𝐫 8740135346\n2026-12-01 18:23:12,649 (__init__.py:1301 MainThread) ERROR - TeleBot: \"Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running\"\n2026-12-01 18:23:12,649 - TeleBot - ERROR - Threaded polling exception: A request to the Telegram API was unsuccessful. Error code: 409. Description: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running",
-      "last_exit_code": -15,
-      "last_exit_at": "2026-12-01T18:23:29.476277+00:00"
+      "last_started": "2026-12-02T10:40:55.278189+00:00",
+      "last_error": "════════════════ START 2026-12-02T10:40:55.214380+00:00 ════════════════",
+      "last_exit_code": 0,
+      "last_exit_at": "2026-12-02T10:40:55.525418+00:00"
     },
     "3e7baa11a454c42f": {
       "_id": "3e7baa11a454c42f",
@@ -219,33 +219,10 @@
       "status": "crashed",
       "cron": {},
       "gh_synced_at": 0,
-      "last_started": "2026-12-02T10:35:53.328836+00:00",
-      "last_error": "════════════════ START 2026-12-02T10:35:53.289568+00:00 ════════════════\n  File \"/home/master/spynode/data/projects/premium-hosting-main--1--d080/sandbox/8740135346_3e7baa11a454c42f/igcookieapi.py\", line 81\n    root@ip-172-31-28-125:/home/ubuntu#\n                         ^\nSyntaxError: invalid syntax",
+      "last_started": "2026-12-02T10:40:55.577735+00:00",
+      "last_error": "════════════════ START 2026-12-02T10:40:55.513814+00:00 ════════════════\n  File \"/home/master/spynode/data/projects/premium-hosting-main--1--d080/sandbox/8740135346_3e7baa11a454c42f/igcookieapi.py\", line 81\n    root@ip-172-31-28-125:/home/ubuntu#\n                         ^\nSyntaxError: invalid syntax",
       "last_exit_code": 1,
-      "last_exit_at": "2026-12-02T10:35:53.341312+00:00"
-    },
-    "ef5ce1c74625dc6a": {
-      "_id": "ef5ce1c74625dc6a",
-      "owner": 8740135346,
-      "name": "jdhdjd",
-      "dir": "/home/master/spynode/data/projects/premium-hosting-main--1--d080/sandbox/8740135346_ef5ce1c74625dc6a",
-      "created": "2026-12-02T10:18:56.103467+00:00",
-      "enc_files": [
-        {
-          "key_id": "LBBQkVP8GQN48_2DXHyUfQ",
-          "enc_path": "/home/master/spynode/data/projects/premium-hosting-main--1--d080/storage/encfiles/8740135346/1796206736_jdhdjd_py.enc",
-          "filename": "jdhdjd.py",
-          "rel_path": "jdhdjd.py"
-        }
-      ],
-      "env": {},
-      "status": "running",
-      "cron": {},
-      "gh_synced_at": 0,
-      "last_started": "2026-12-02T10:35:52.055116+00:00",
-      "last_error": "════════════════ START 2026-12-02T10:35:52.013871+00:00 ════════════════",
-      "last_exit_code": 0,
-      "last_exit_at": "2026-12-02T10:35:52.202316+00:00"
+      "last_exit_at": "2026-12-02T10:40:55.609494+00:00"
     }
   },
   "payments": [],
@@ -412,6 +389,24 @@
       "uid": 8740135346,
       "action": "bot_delete",
       "detail": "bot=ef5ce1c74625dc6a"
+    },
+    {
+      "ts": "2026-12-02T10:39:40.615925+00:00",
+      "uid": 8740135346,
+      "action": "bot_delete",
+      "detail": "bot=aac63201a67771a4"
+    },
+    {
+      "ts": "2026-12-02T10:39:52.783370+00:00",
+      "uid": 8740135346,
+      "action": "bot_delete",
+      "detail": "bot=ef5ce1c74625dc6a"
+    },
+    {
+      "ts": "2026-12-02T10:40:03.760062+00:00",
+      "uid": 8740135346,
+      "action": "bot_delete",
+      "detail": "bot=3e7baa11a454c42f"
     }
   ],
   "coupons": {},
