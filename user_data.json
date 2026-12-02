@@ -7,7 +7,7 @@
       "plan": "terminal",
       "plan_expires": "2027-12-01T17:55:00.309345+00:00",
       "joined": "2026-12-01T17:41:21.588095+00:00",
-      "last_seen": "2026-12-02T10:25:44.438614+00:00",
+      "last_seen": "2026-12-02T10:28:41.607884+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -22,7 +22,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 7,
-        "logins": 251
+        "logins": 283
       },
       "last_expiry_warn": -1
     },
@@ -201,51 +201,6 @@
       "last_exit_code": -15,
       "last_exit_at": "2026-12-01T18:23:29.476277+00:00"
     },
-    "ef5ce1c74625dc6a": {
-      "_id": "ef5ce1c74625dc6a",
-      "owner": 8740135346,
-      "name": "jdhdjd",
-      "dir": "/home/master/spynode/data/projects/premium-hosting-main--1--d080/sandbox/8740135346_ef5ce1c74625dc6a",
-      "created": "2026-12-02T10:18:56.103467+00:00",
-      "enc_files": [
-        {
-          "key_id": "LBBQkVP8GQN48_2DXHyUfQ",
-          "enc_path": "/home/master/spynode/data/projects/premium-hosting-main--1--d080/storage/encfiles/8740135346/1796206736_jdhdjd_py.enc",
-          "filename": "jdhdjd.py",
-          "rel_path": "jdhdjd.py"
-        }
-      ],
-      "env": {},
-      "status": "running",
-      "cron": {},
-      "gh_synced_at": 0,
-      "last_started": "2026-12-02T10:25:47.149091+00:00",
-      "last_error": "════════════════ START 2026-12-02T10:25:47.086837+00:00 ════════════════",
-      "last_exit_code": 0,
-      "last_exit_at": "2026-12-02T10:25:47.326664+00:00"
-    },
-    "ec1a41eb0f61d1ce": {
-      "_id": "ec1a41eb0f61d1ce",
-      "owner": 8740135346,
-      "name": "jdhdjd",
-      "dir": "/home/master/spynode/data/projects/premium-hosting-main--1--d080/sandbox/8740135346_ec1a41eb0f61d1ce",
-      "created": "2026-12-02T10:24:06.767923+00:00",
-      "enc_files": [
-        {
-          "key_id": "Uc2ge3x16IbI9ONymYwMdA",
-          "enc_path": "/home/master/spynode/data/projects/premium-hosting-main--1--d080/storage/encfiles/8740135346/1796207047_jdhdjd_py.enc",
-          "filename": "jdhdjd.py",
-          "rel_path": "jdhdjd.py"
-        }
-      ],
-      "env": {},
-      "status": "stopped",
-      "cron": {},
-      "gh_synced_at": 0,
-      "last_started": "2026-12-02T10:24:18.856276+00:00",
-      "last_error": "",
-      "last_exit_code": null
-    },
     "3e7baa11a454c42f": {
       "_id": "3e7baa11a454c42f",
       "owner": 8740135346,
@@ -264,10 +219,33 @@
       "status": "crashed",
       "cron": {},
       "gh_synced_at": 0,
-      "last_started": "2026-12-02T10:25:48.173825+00:00",
-      "last_error": "════════════════ START 2026-12-02T10:25:48.140538+00:00 ════════════════\n  File \"/home/master/spynode/data/projects/premium-hosting-main--1--d080/sandbox/8740135346_3e7baa11a454c42f/igcookieapi.py\", line 81\n    root@ip-172-31-28-125:/home/ubuntu#\n                         ^\nSyntaxError: invalid syntax",
+      "last_started": "2026-12-02T10:30:49.592204+00:00",
+      "last_error": "════════════════ START 2026-12-02T10:30:49.559507+00:00 ════════════════\n  File \"/home/master/spynode/data/projects/premium-hosting-main--1--d080/sandbox/8740135346_3e7baa11a454c42f/igcookieapi.py\", line 81\n    root@ip-172-31-28-125:/home/ubuntu#\n                         ^\nSyntaxError: invalid syntax",
       "last_exit_code": 1,
-      "last_exit_at": "2026-12-02T10:25:48.184791+00:00"
+      "last_exit_at": "2026-12-02T10:30:49.614422+00:00"
+    },
+    "ef5ce1c74625dc6a": {
+      "_id": "ef5ce1c74625dc6a",
+      "owner": 8740135346,
+      "name": "jdhdjd",
+      "dir": "/home/master/spynode/data/projects/premium-hosting-main--1--d080/sandbox/8740135346_ef5ce1c74625dc6a",
+      "created": "2026-12-02T10:18:56.103467+00:00",
+      "enc_files": [
+        {
+          "key_id": "LBBQkVP8GQN48_2DXHyUfQ",
+          "enc_path": "/home/master/spynode/data/projects/premium-hosting-main--1--d080/storage/encfiles/8740135346/1796206736_jdhdjd_py.enc",
+          "filename": "jdhdjd.py",
+          "rel_path": "jdhdjd.py"
+        }
+      ],
+      "env": {},
+      "status": "running",
+      "cron": {},
+      "gh_synced_at": 0,
+      "last_started": "2026-12-02T10:30:51.655184+00:00",
+      "last_error": "════════════════ START 2026-12-02T10:30:51.538741+00:00 ════════════════",
+      "last_exit_code": 0,
+      "last_exit_at": "2026-12-02T10:30:51.850951+00:00"
     }
   },
   "payments": [],
@@ -404,6 +382,36 @@
       "uid": 8740135346,
       "action": "bot_delete",
       "detail": "bot=3e7baa11a454c42f"
+    },
+    {
+      "ts": "2026-12-02T10:26:35.026906+00:00",
+      "uid": 8740135346,
+      "action": "clear_cache",
+      "detail": "manual"
+    },
+    {
+      "ts": "2026-12-02T10:27:15.668645+00:00",
+      "uid": 8740135346,
+      "action": "clean_orphans",
+      "detail": "sandboxes=4 files=0"
+    },
+    {
+      "ts": "2026-12-02T10:28:15.971975+00:00",
+      "uid": 8740135346,
+      "action": "bot_delete",
+      "detail": "bot=ec1a41eb0f61d1ce"
+    },
+    {
+      "ts": "2026-12-02T10:28:26.302781+00:00",
+      "uid": 8740135346,
+      "action": "bot_delete",
+      "detail": "bot=3e7baa11a454c42f"
+    },
+    {
+      "ts": "2026-12-02T10:28:36.070513+00:00",
+      "uid": 8740135346,
+      "action": "bot_delete",
+      "detail": "bot=ef5ce1c74625dc6a"
     }
   ],
   "coupons": {},
