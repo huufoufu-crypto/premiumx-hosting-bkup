@@ -7,7 +7,7 @@
       "plan": "terminal",
       "plan_expires": "2027-12-01T17:55:00.309345+00:00",
       "joined": "2026-12-01T17:41:21.588095+00:00",
-      "last_seen": "2026-12-02T10:20:42.187856+00:00",
+      "last_seen": "2026-12-02T10:25:44.438614+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -21,8 +21,8 @@
       "bot_slots_bonus": 0,
       "stats": {
         "commands": 0,
-        "bots_uploaded": 5,
-        "logins": 216
+        "bots_uploaded": 7,
+        "logins": 251
       },
       "last_expiry_warn": -1
     },
@@ -219,10 +219,55 @@
       "status": "running",
       "cron": {},
       "gh_synced_at": 0,
-      "last_started": "2026-12-02T10:20:47.426149+00:00",
-      "last_error": "════════════════ START 2026-12-02T10:20:47.368079+00:00 ════════════════",
+      "last_started": "2026-12-02T10:25:47.149091+00:00",
+      "last_error": "════════════════ START 2026-12-02T10:25:47.086837+00:00 ════════════════",
       "last_exit_code": 0,
-      "last_exit_at": "2026-12-02T10:20:47.658038+00:00"
+      "last_exit_at": "2026-12-02T10:25:47.326664+00:00"
+    },
+    "ec1a41eb0f61d1ce": {
+      "_id": "ec1a41eb0f61d1ce",
+      "owner": 8740135346,
+      "name": "jdhdjd",
+      "dir": "/home/master/spynode/data/projects/premium-hosting-main--1--d080/sandbox/8740135346_ec1a41eb0f61d1ce",
+      "created": "2026-12-02T10:24:06.767923+00:00",
+      "enc_files": [
+        {
+          "key_id": "Uc2ge3x16IbI9ONymYwMdA",
+          "enc_path": "/home/master/spynode/data/projects/premium-hosting-main--1--d080/storage/encfiles/8740135346/1796207047_jdhdjd_py.enc",
+          "filename": "jdhdjd.py",
+          "rel_path": "jdhdjd.py"
+        }
+      ],
+      "env": {},
+      "status": "stopped",
+      "cron": {},
+      "gh_synced_at": 0,
+      "last_started": "2026-12-02T10:24:18.856276+00:00",
+      "last_error": "",
+      "last_exit_code": null
+    },
+    "3e7baa11a454c42f": {
+      "_id": "3e7baa11a454c42f",
+      "owner": 8740135346,
+      "name": "igcookieapi",
+      "dir": "/home/master/spynode/data/projects/premium-hosting-main--1--d080/sandbox/8740135346_3e7baa11a454c42f",
+      "created": "2026-12-02T10:21:53.702838+00:00",
+      "enc_files": [
+        {
+          "key_id": "ZleSftHWngFnPgFgWwquhw",
+          "enc_path": "/home/master/spynode/data/projects/premium-hosting-main--1--d080/storage/encfiles/8740135346/1796206914_igcookieapi_py.enc",
+          "filename": "igcookieapi.py",
+          "rel_path": "igcookieapi.py"
+        }
+      ],
+      "env": {},
+      "status": "crashed",
+      "cron": {},
+      "gh_synced_at": 0,
+      "last_started": "2026-12-02T10:25:48.173825+00:00",
+      "last_error": "════════════════ START 2026-12-02T10:25:48.140538+00:00 ════════════════\n  File \"/home/master/spynode/data/projects/premium-hosting-main--1--d080/sandbox/8740135346_3e7baa11a454c42f/igcookieapi.py\", line 81\n    root@ip-172-31-28-125:/home/ubuntu#\n                         ^\nSyntaxError: invalid syntax",
+      "last_exit_code": 1,
+      "last_exit_at": "2026-12-02T10:25:48.184791+00:00"
     }
   },
   "payments": [],
@@ -323,6 +368,42 @@
       "uid": 7958364334,
       "action": "bot_delete",
       "detail": "bot=12c2aa8a52736054"
+    },
+    {
+      "ts": "2026-12-02T10:21:30.031564+00:00",
+      "uid": 8740135346,
+      "action": "bot_delete",
+      "detail": "bot=ef5ce1c74625dc6a"
+    },
+    {
+      "ts": "2026-12-02T10:23:33.611116+00:00",
+      "uid": 8740135346,
+      "action": "bot_delete",
+      "detail": "bot=3e7baa11a454c42f"
+    },
+    {
+      "ts": "2026-12-02T10:23:41.999333+00:00",
+      "uid": 8740135346,
+      "action": "bot_delete",
+      "detail": "bot=ef5ce1c74625dc6a"
+    },
+    {
+      "ts": "2026-12-02T10:23:52.714772+00:00",
+      "uid": 8740135346,
+      "action": "bot_delete",
+      "detail": "bot=3e7baa11a454c42f"
+    },
+    {
+      "ts": "2026-12-02T10:24:33.288456+00:00",
+      "uid": 8740135346,
+      "action": "bot_delete",
+      "detail": "bot=3e7baa11a454c42f"
+    },
+    {
+      "ts": "2026-12-02T10:25:16.485714+00:00",
+      "uid": 8740135346,
+      "action": "bot_delete",
+      "detail": "bot=3e7baa11a454c42f"
     }
   ],
   "coupons": {},
@@ -394,6 +475,22 @@
       "verdict": "SUSPICIOUS",
       "risk_score": 10,
       "summary": "🔍 File suspicious hai. Admin se manual review karwao."
+    },
+    {
+      "ts": "2026-12-02T10:21:53.979966+00:00",
+      "uid": "8740135346",
+      "filename": "igcookieapi.py",
+      "verdict": "SAFE",
+      "risk_score": 5,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-02T10:24:07.045749+00:00",
+      "uid": "8740135346",
+      "filename": "jdhdjd.py",
+      "verdict": "SAFE",
+      "risk_score": 0,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
     }
   ]
 }
