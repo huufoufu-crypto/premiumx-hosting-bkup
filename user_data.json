@@ -196,10 +196,10 @@
       "status": "running",
       "cron": {},
       "gh_synced_at": 0,
-      "last_started": "2026-12-03T16:32:33.992877+00:00",
-      "last_error": "════════════════ START 2026-12-03T16:32:33.932228+00:00 ════════════════",
-      "last_exit_code": 0,
-      "last_exit_at": "2026-12-03T16:32:34.296757+00:00"
+      "last_started": "2026-12-03T16:37:39.042112+00:00",
+      "last_error": "",
+      "last_exit_code": null,
+      "last_exit_at": "2026-12-03T16:37:35.797841+00:00"
     },
     "3e7baa11a454c42f": {
       "_id": "3e7baa11a454c42f",
@@ -219,10 +219,10 @@
       "status": "running",
       "cron": {},
       "gh_synced_at": 0,
-      "last_started": "2026-12-03T16:32:36.388978+00:00",
+      "last_started": "2026-12-03T16:37:37.097350+00:00",
       "last_error": "",
       "last_exit_code": null,
-      "last_exit_at": "2026-12-03T16:32:33.096804+00:00"
+      "last_exit_at": "2026-12-03T16:37:33.853532+00:00"
     },
     "96592777b3bdf3e9": {
       "_id": "96592777b3bdf3e9",
