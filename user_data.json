@@ -221,10 +221,10 @@
       "status": "crashed",
       "cron": {},
       "gh_synced_at": 0,
-      "last_started": "2026-12-03T22:25:50.790208+00:00",
-      "last_error": "════════════════ START 2026-12-03T22:25:50.732106+00:00 ════════════════\n  File \"/home/master/spynode/data/projects/premium-hosting-main--1--d080/sandbox/8740135346_3e7baa11a454c42f/igcookieapi.py\", line 81\n    root@ip-172-31-28-125:/home/ubuntu#\n                         ^\nSyntaxError: invalid syntax",
+      "last_started": "2026-12-03T22:30:52.102505+00:00",
+      "last_error": "════════════════ START 2026-12-03T22:30:51.969372+00:00 ════════════════\n  File \"/home/master/spynode/data/projects/premium-hosting-main--1--d080/sandbox/8740135346_3e7baa11a454c42f/igcookieapi.py\", line 81\n    root@ip-172-31-28-125:/home/ubuntu#\n                         ^\nSyntaxError: invalid syntax",
       "last_exit_code": 1,
-      "last_exit_at": "2026-12-03T22:25:50.800171+00:00"
+      "last_exit_at": "2026-12-03T22:30:52.124009+00:00"
     },
     "96592777b3bdf3e9": {
       "_id": "96592777b3bdf3e9",
@@ -311,10 +311,10 @@
       "status": "running",
       "cron": {},
       "gh_synced_at": 0,
-      "last_started": "2026-12-03T22:25:50.490137+00:00",
-      "last_error": "════════════════ START 2026-12-03T22:25:50.428283+00:00 ════════════════",
+      "last_started": "2026-12-03T22:30:51.538180+00:00",
+      "last_error": "════════════════ START 2026-12-03T22:30:51.445112+00:00 ════════════════",
       "last_exit_code": 0,
-      "last_exit_at": "2026-12-03T22:25:50.696775+00:00"
+      "last_exit_at": "2026-12-03T22:30:51.732310+00:00"
     }
   },
   "payments": [],
