@@ -7,7 +7,7 @@
       "plan": "terminal",
       "plan_expires": "2027-12-01T17:55:00.309345+00:00",
       "joined": "2026-12-01T17:41:21.588095+00:00",
-      "last_seen": "2026-12-03T03:59:16.703738+00:00",
+      "last_seen": "2026-12-03T16:54:07.961393+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -22,7 +22,7 @@
       "stats": {
         "commands": 0,
         "bots_uploaded": 7,
-        "logins": 305
+        "logins": 310
       },
       "last_expiry_warn": -1
     },
@@ -183,7 +183,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-03T16:51:54.877957+00:00",
-      "last_seen": "2026-12-03T16:52:11.936936+00:00",
+      "last_seen": "2026-12-03T16:54:28.879371+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -197,35 +197,12 @@
       "bot_slots_bonus": 0,
       "stats": {
         "commands": 0,
-        "bots_uploaded": 0,
-        "logins": 2
+        "bots_uploaded": 1,
+        "logins": 4
       }
     }
   },
   "bots": {
-    "ef5ce1c74625dc6a": {
-      "_id": "ef5ce1c74625dc6a",
-      "owner": 8740135346,
-      "name": "jdhdjd",
-      "dir": "/home/master/spynode/data/projects/premium-hosting-main--1--d080/sandbox/8740135346_ef5ce1c74625dc6a",
-      "created": "2026-12-02T10:18:56.103467+00:00",
-      "enc_files": [
-        {
-          "key_id": "LBBQkVP8GQN48_2DXHyUfQ",
-          "enc_path": "/home/master/spynode/data/projects/premium-hosting-main--1--d080/storage/encfiles/8740135346/1796206736_jdhdjd_py.enc",
-          "filename": "jdhdjd.py",
-          "rel_path": "jdhdjd.py"
-        }
-      ],
-      "env": {},
-      "status": "running",
-      "cron": {},
-      "gh_synced_at": 0,
-      "last_started": "2026-12-03T16:52:45.435490+00:00",
-      "last_error": "════════════════ START 2026-12-03T16:52:45.345666+00:00 ════════════════",
-      "last_exit_code": 0,
-      "last_exit_at": "2026-12-03T16:52:45.662715+00:00"
-    },
     "3e7baa11a454c42f": {
       "_id": "3e7baa11a454c42f",
       "owner": 8740135346,
@@ -244,10 +221,10 @@
       "status": "crashed",
       "cron": {},
       "gh_synced_at": 0,
-      "last_started": "2026-12-03T16:52:45.503534+00:00",
-      "last_error": "════════════════ START 2026-12-03T16:52:45.393290+00:00 ════════════════\n  File \"/home/master/spynode/data/projects/premium-hosting-main--1--d080/sandbox/8740135346_3e7baa11a454c42f/igcookieapi.py\", line 81\n    root@ip-172-31-28-125:/home/ubuntu#\n                         ^\nSyntaxError: invalid syntax",
+      "last_started": "2026-12-03T16:57:46.001095+00:00",
+      "last_error": "════════════════ START 2026-12-03T16:57:45.921308+00:00 ════════════════\n  File \"/home/master/spynode/data/projects/premium-hosting-main--1--d080/sandbox/8740135346_3e7baa11a454c42f/igcookieapi.py\", line 81\n    root@ip-172-31-28-125:/home/ubuntu#\n                         ^\nSyntaxError: invalid syntax",
       "last_exit_code": 1,
-      "last_exit_at": "2026-12-03T16:52:45.524243+00:00"
+      "last_exit_at": "2026-12-03T16:57:46.005931+00:00"
     },
     "96592777b3bdf3e9": {
       "_id": "96592777b3bdf3e9",
@@ -270,6 +247,74 @@
       "last_started": "2026-12-03T16:04:29.078171+00:00",
       "last_error": "",
       "last_exit_code": null
+    },
+    "ec8e3d7bdab310d5": {
+      "_id": "ec8e3d7bdab310d5",
+      "owner": 6603909784,
+      "name": "HOSTHOM_py",
+      "dir": "/home/master/spynode/data/projects/premium-hosting-main--1--d080/sandbox/6603909784_ec8e3d7bdab310d5",
+      "created": "2026-12-03T16:53:45.833809+00:00",
+      "enc_files": [
+        {
+          "key_id": "7MpgOD-xKQaad0sMF869fA",
+          "enc_path": "/home/master/spynode/data/projects/premium-hosting-main--1--d080/storage/encfiles/6603909784/1796316826_Procfile.enc",
+          "filename": "Procfile",
+          "rel_path": "Procfile"
+        },
+        {
+          "key_id": "ZvzN45C8kWM3TOURbFsNJA",
+          "enc_path": "/home/master/spynode/data/projects/premium-hosting-main--1--d080/storage/encfiles/6603909784/1796316827_bot_py.enc",
+          "filename": "bot.py",
+          "rel_path": "bot.py"
+        },
+        {
+          "key_id": "pohUbiZpRDoSNePSG7ahOw",
+          "enc_path": "/home/master/spynode/data/projects/premium-hosting-main--1--d080/storage/encfiles/6603909784/1796316829_requirements_txt.enc",
+          "filename": "requirements.txt",
+          "rel_path": "requirements.txt"
+        },
+        {
+          "key_id": "BKb19V3Jv-b1nI3EYXkHfA",
+          "enc_path": "/home/master/spynode/data/projects/premium-hosting-main--1--d080/storage/encfiles/6603909784/1796316830_runtime_txt.enc",
+          "filename": "runtime.txt",
+          "rel_path": "runtime.txt"
+        }
+      ],
+      "env": {},
+      "status": "running",
+      "cron": {},
+      "security_scan": {
+        "verdict": "SUSPICIOUS",
+        "risk_score": 30,
+        "summary": "File type 'procfile' allow nahi hai."
+      },
+      "gh_synced_at": 0,
+      "last_started": "2026-12-03T16:54:06.313982+00:00",
+      "last_error": "",
+      "last_exit_code": null
+    },
+    "ef5ce1c74625dc6a": {
+      "_id": "ef5ce1c74625dc6a",
+      "owner": 8740135346,
+      "name": "jdhdjd",
+      "dir": "/home/master/spynode/data/projects/premium-hosting-main--1--d080/sandbox/8740135346_ef5ce1c74625dc6a",
+      "created": "2026-12-02T10:18:56.103467+00:00",
+      "enc_files": [
+        {
+          "key_id": "LBBQkVP8GQN48_2DXHyUfQ",
+          "enc_path": "/home/master/spynode/data/projects/premium-hosting-main--1--d080/storage/encfiles/8740135346/1796206736_jdhdjd_py.enc",
+          "filename": "jdhdjd.py",
+          "rel_path": "jdhdjd.py"
+        }
+      ],
+      "env": {},
+      "status": "running",
+      "cron": {},
+      "gh_synced_at": 0,
+      "last_started": "2026-12-03T16:57:47.867314+00:00",
+      "last_error": "════════════════ START 2026-12-03T16:57:47.763447+00:00 ════════════════",
+      "last_exit_code": 0,
+      "last_exit_at": "2026-12-03T16:57:48.212261+00:00"
     }
   },
   "payments": [],
@@ -466,6 +511,12 @@
       "uid": 6603909784,
       "action": "captcha_pass",
       "detail": "verified after 0 try(s)"
+    },
+    {
+      "ts": "2026-12-03T16:54:08.228250+00:00",
+      "uid": 8740135346,
+      "action": "bot_delete",
+      "detail": "bot=ef5ce1c74625dc6a"
     }
   ],
   "coupons": {},
@@ -569,6 +620,14 @@
       "verdict": "SAFE",
       "risk_score": 20,
       "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-03T16:53:46.438400+00:00",
+      "uid": "6603909784",
+      "filename": "Procfile",
+      "verdict": "SUSPICIOUS",
+      "risk_score": 30,
+      "summary": "File type 'procfile' allow nahi hai."
     }
   ]
 }
