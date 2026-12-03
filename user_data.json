@@ -175,6 +175,31 @@
         "bots_uploaded": 1,
         "logins": 11
       }
+    },
+    "6603909784": {
+      "_id": 6603909784,
+      "name": "𓆪⃖『᭄⃝ 𝕽卂ㄥ千 ⃟꯭⎯👑⃪͢𓆩⚡𓆪⎯꯭⃝͢.",
+      "username": "Ralt_18",
+      "plan": "free",
+      "plan_expires": null,
+      "joined": "2026-12-03T16:51:54.877957+00:00",
+      "last_seen": "2026-12-03T16:52:11.936936+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": "2026-12-03T16:52:05.568062+00:00",
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "trial_used": false,
+      "bot_slots_bonus": 0,
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 2
+      }
     }
   },
   "bots": {
@@ -196,10 +221,10 @@
       "status": "running",
       "cron": {},
       "gh_synced_at": 0,
-      "last_started": "2026-12-03T16:47:41.546192+00:00",
-      "last_error": "════════════════ START 2026-12-03T16:47:41.490712+00:00 ════════════════",
+      "last_started": "2026-12-03T16:52:45.435490+00:00",
+      "last_error": "════════════════ START 2026-12-03T16:52:45.345666+00:00 ════════════════",
       "last_exit_code": 0,
-      "last_exit_at": "2026-12-03T16:47:41.812570+00:00"
+      "last_exit_at": "2026-12-03T16:52:45.662715+00:00"
     },
     "3e7baa11a454c42f": {
       "_id": "3e7baa11a454c42f",
@@ -216,13 +241,13 @@
         }
       ],
       "env": {},
-      "status": "running",
+      "status": "crashed",
       "cron": {},
       "gh_synced_at": 0,
-      "last_started": "2026-12-03T16:47:41.266299+00:00",
-      "last_error": "",
-      "last_exit_code": null,
-      "last_exit_at": "2026-12-03T16:47:37.928285+00:00"
+      "last_started": "2026-12-03T16:52:45.503534+00:00",
+      "last_error": "════════════════ START 2026-12-03T16:52:45.393290+00:00 ════════════════\n  File \"/home/master/spynode/data/projects/premium-hosting-main--1--d080/sandbox/8740135346_3e7baa11a454c42f/igcookieapi.py\", line 81\n    root@ip-172-31-28-125:/home/ubuntu#\n                         ^\nSyntaxError: invalid syntax",
+      "last_exit_code": 1,
+      "last_exit_at": "2026-12-03T16:52:45.524243+00:00"
     },
     "96592777b3bdf3e9": {
       "_id": "96592777b3bdf3e9",
@@ -435,6 +460,12 @@
       "uid": 9083695777,
       "action": "bot_delete",
       "detail": "bot=bc572ebdef202fa0"
+    },
+    {
+      "ts": "2026-12-03T16:52:06.351957+00:00",
+      "uid": 6603909784,
+      "action": "captcha_pass",
+      "detail": "verified after 0 try(s)"
     }
   ],
   "coupons": {},
