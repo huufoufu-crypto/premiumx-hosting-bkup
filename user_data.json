@@ -311,10 +311,10 @@
       "status": "running",
       "cron": {},
       "gh_synced_at": 0,
-      "last_started": "2026-12-04T04:37:59.211527+00:00",
-      "last_error": "",
-      "last_exit_code": null,
-      "last_exit_at": "2026-12-04T04:37:56.025065+00:00"
+      "last_started": "2026-12-04T04:42:58.804695+00:00",
+      "last_error": "════════════════ START 2026-12-04T04:42:58.790472+00:00 ════════════════",
+      "last_exit_code": 0,
+      "last_exit_at": "2026-12-04T04:42:58.937970+00:00"
     }
   },
   "payments": [],
