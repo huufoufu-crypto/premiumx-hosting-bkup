@@ -200,6 +200,31 @@
         "bots_uploaded": 1,
         "logins": 9
       }
+    },
+    "6446496730": {
+      "_id": 6446496730,
+      "name": "CLASSY~獨自🪐",
+      "username": "Mrr_Classyy",
+      "plan": "free",
+      "plan_expires": null,
+      "joined": "2026-12-05T15:10:31.725964+00:00",
+      "last_seen": "2026-12-05T15:13:47.314653+00:00",
+      "banned": false,
+      "ban_reason": "",
+      "wallet": 0,
+      "kyc": false,
+      "verified": true,
+      "verified_at": "2026-12-05T15:12:05.814350+00:00",
+      "ref_by": null,
+      "ref_count": 0,
+      "ref_credit": 0,
+      "trial_used": false,
+      "bot_slots_bonus": 0,
+      "stats": {
+        "commands": 0,
+        "bots_uploaded": 0,
+        "logins": 8
+      }
     }
   },
   "bots": {
@@ -563,6 +588,12 @@
       "uid": 9083695777,
       "action": "bot_delete",
       "detail": "bot=a15edbe17bef22f0"
+    },
+    {
+      "ts": "2026-12-05T15:12:06.413941+00:00",
+      "uid": 6446496730,
+      "action": "captcha_pass",
+      "detail": "verified after 0 try(s)"
     }
   ],
   "coupons": {},
