@@ -208,7 +208,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-05T15:10:31.725964+00:00",
-      "last_seen": "2026-12-05T17:20:05.633768+00:00",
+      "last_seen": "2026-12-05T17:21:16.569548+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -222,8 +222,8 @@
       "bot_slots_bonus": 0,
       "stats": {
         "commands": 0,
-        "bots_uploaded": 3,
-        "logins": 37
+        "bots_uploaded": 4,
+        "logins": 40
       }
     }
   },
@@ -385,6 +385,28 @@
       "last_error": "════════════════ START 2026-12-05T17:10:55.511629+00:00 ════════════════\nERROR: No bot tokens found! Set BOT_TOKEN_1, BOT_TOKEN_2, etc. environment variables",
       "last_exit_code": 1,
       "last_exit_at": "2026-12-05T17:10:56.240419+00:00"
+    },
+    "bd97a25d4b65f4de": {
+      "_id": "bd97a25d4b65f4de",
+      "owner": 6446496730,
+      "name": "cl",
+      "dir": "/home/master/spynode/data/projects/premium-hosting-main--1--d080/sandbox/6446496730_bd97a25d4b65f4de",
+      "created": "2026-12-05T17:21:17.481402+00:00",
+      "enc_files": [
+        {
+          "key_id": "evOnJCYO6MbencOozMO5vg",
+          "enc_path": "/home/master/spynode/data/projects/premium-hosting-main--1--d080/storage/encfiles/6446496730/1796491278_cl_py.enc",
+          "filename": "cl.py",
+          "rel_path": "cl.py"
+        }
+      ],
+      "env": {},
+      "status": "running",
+      "cron": {},
+      "gh_synced_at": 0,
+      "last_started": "2026-12-05T17:21:27.918386+00:00",
+      "last_error": "",
+      "last_exit_code": null
     }
   },
   "payments": [],
@@ -801,6 +823,14 @@
       "ts": "2026-12-05T17:10:48.989267+00:00",
       "uid": "6446496730",
       "filename": "classy.py",
+      "verdict": "SAFE",
+      "risk_score": 25,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-05T17:21:17.904696+00:00",
+      "uid": "6446496730",
+      "filename": "cl.py",
       "verdict": "SAFE",
       "risk_score": 25,
       "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
