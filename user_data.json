@@ -133,7 +133,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-02T10:01:29.640434+00:00",
-      "last_seen": "2026-12-04T08:09:40.337593+00:00",
+      "last_seen": "2026-12-05T08:38:21.634751+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -147,8 +147,8 @@
       "bot_slots_bonus": 0,
       "stats": {
         "commands": 0,
-        "bots_uploaded": 2,
-        "logins": 24
+        "bots_uploaded": 3,
+        "logins": 30
       }
     },
     "7958364334": {
@@ -335,6 +335,28 @@
       "cron": {},
       "gh_synced_at": 0,
       "last_started": "2026-12-05T07:22:03.433428+00:00",
+      "last_error": "",
+      "last_exit_code": null
+    },
+    "a15edbe17bef22f0": {
+      "_id": "a15edbe17bef22f0",
+      "owner": 9083695777,
+      "name": "xeni",
+      "dir": "/home/master/spynode/data/projects/premium-hosting-main--1--d080/sandbox/9083695777_a15edbe17bef22f0",
+      "created": "2026-12-05T08:37:48.003528+00:00",
+      "enc_files": [
+        {
+          "key_id": "UT6HMrbAEB7xRaf0ew9YOA",
+          "enc_path": "/home/master/spynode/data/projects/premium-hosting-main--1--d080/storage/encfiles/9083695777/1796459868_xeni_py.enc",
+          "filename": "xeni.py",
+          "rel_path": "xeni.py"
+        }
+      ],
+      "env": {},
+      "status": "running",
+      "cron": {},
+      "gh_synced_at": 0,
+      "last_started": "2026-12-05T08:37:54.606330+00:00",
       "last_error": "",
       "last_exit_code": null
     }
@@ -697,6 +719,14 @@
       "ts": "2026-12-05T07:21:51.570342+00:00",
       "uid": "7289146443",
       "filename": "butterscotch.py",
+      "verdict": "SAFE",
+      "risk_score": 25,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-05T08:37:48.463583+00:00",
+      "uid": "9083695777",
+      "filename": "xeni.py",
       "verdict": "SAFE",
       "risk_score": 25,
       "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
