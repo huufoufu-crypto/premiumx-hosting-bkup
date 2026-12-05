@@ -208,7 +208,7 @@
       "plan": "free",
       "plan_expires": null,
       "joined": "2026-12-05T15:10:31.725964+00:00",
-      "last_seen": "2026-12-05T17:09:45.754957+00:00",
+      "last_seen": "2026-12-05T17:10:47.891052+00:00",
       "banned": false,
       "ban_reason": "",
       "wallet": 0,
@@ -222,8 +222,8 @@
       "bot_slots_bonus": 0,
       "stats": {
         "commands": 0,
-        "bots_uploaded": 2,
-        "logins": 18
+        "bots_uploaded": 3,
+        "logins": 28
       }
     }
   },
@@ -363,28 +363,6 @@
       "last_error": "",
       "last_exit_code": null
     },
-    "0955b00d316cf537": {
-      "_id": "0955b00d316cf537",
-      "owner": 6446496730,
-      "name": "LAKA",
-      "dir": "/home/master/spynode/data/projects/premium-hosting-main--1--d080/sandbox/6446496730_0955b00d316cf537",
-      "created": "2026-12-05T15:16:20.230637+00:00",
-      "enc_files": [
-        {
-          "key_id": "fqSVzmEG4248HWruA5g1tA",
-          "enc_path": "/home/master/spynode/data/projects/premium-hosting-main--1--d080/storage/encfiles/6446496730/1796483781_LAKA_py.enc",
-          "filename": "LAKA.py",
-          "rel_path": "LAKA.py"
-        }
-      ],
-      "env": {},
-      "status": "running",
-      "cron": {},
-      "gh_synced_at": 0,
-      "last_started": "2026-12-05T15:16:38.340732+00:00",
-      "last_error": "",
-      "last_exit_code": null
-    },
     "2f15a580095e67c5": {
       "_id": "2f15a580095e67c5",
       "owner": 6446496730,
@@ -406,6 +384,29 @@
       "last_started": "2026-12-05T15:17:16.867223+00:00",
       "last_error": "",
       "last_exit_code": null
+    },
+    "9c10eb25b8c11a4f": {
+      "_id": "9c10eb25b8c11a4f",
+      "owner": 6446496730,
+      "name": "classy",
+      "dir": "/home/master/spynode/data/projects/premium-hosting-main--1--d080/sandbox/6446496730_9c10eb25b8c11a4f",
+      "created": "2026-12-05T17:10:48.634775+00:00",
+      "enc_files": [
+        {
+          "key_id": "MfQCzU16IzjUlGpRIU4AsA",
+          "enc_path": "/home/master/spynode/data/projects/premium-hosting-main--1--d080/storage/encfiles/6446496730/1796490649_classy_py.enc",
+          "filename": "classy.py",
+          "rel_path": "classy.py"
+        }
+      ],
+      "env": {},
+      "status": "crashed",
+      "cron": {},
+      "gh_synced_at": 0,
+      "last_started": "2026-12-05T17:10:55.759273+00:00",
+      "last_error": "════════════════ START 2026-12-05T17:10:55.511629+00:00 ════════════════\nERROR: No bot tokens found! Set BOT_TOKEN_1, BOT_TOKEN_2, etc. environment variables",
+      "last_exit_code": 1,
+      "last_exit_at": "2026-12-05T17:10:56.240419+00:00"
     }
   },
   "payments": [],
@@ -638,6 +639,12 @@
       "uid": 6446496730,
       "action": "captcha_pass",
       "detail": "verified after 0 try(s)"
+    },
+    {
+      "ts": "2026-12-05T17:10:37.250129+00:00",
+      "uid": 6446496730,
+      "action": "bot_delete",
+      "detail": "bot=0955b00d316cf537"
     }
   ],
   "coupons": {},
@@ -802,6 +809,14 @@
       "ts": "2026-12-05T15:17:02.996265+00:00",
       "uid": "6446496730",
       "filename": "LAKA.py",
+      "verdict": "SAFE",
+      "risk_score": 25,
+      "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
+    },
+    {
+      "ts": "2026-12-05T17:10:48.989267+00:00",
+      "uid": "6446496730",
+      "filename": "classy.py",
       "verdict": "SAFE",
       "risk_score": 25,
       "summary": "✅ File safe lagti hai. Koi major threat nahi mila."
